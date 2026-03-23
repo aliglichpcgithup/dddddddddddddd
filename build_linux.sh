@@ -1,0 +1,1 @@
+python3 -m PyInstaller --noconfirm --onefile --windowed --add-data "pixil-frame-0.png:." --add-data "core:core" --add-data "ui:ui" --name "AGLauncher_Linux" main.py

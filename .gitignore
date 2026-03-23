@@ -1,0 +1,13 @@
+# Папки Minecraft и данные лаунчера
+AGLauncher_Data/
+run/
+
+# Временные файлы Python и сборки
+__pycache__/
+build/
+dist/
+*.spec
+
+# Виртуальное окружение
+venv/
+.venv/
